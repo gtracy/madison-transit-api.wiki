@@ -29,9 +29,9 @@ Enable the bulkloader interface to load the GTFS data into a temporary data mode
 
 `- remote_api: on`
 
-Run the loader from the command line of your development environment
+Run the loader from the command line of your development environment (scroll to the right)
 
-> appcfg.py upload_data --config_file=bulkloader.yaml --filename=mmt_gtfs/stops.txt --kind=StopLocationLoader --url=http://<version>.<appid>.appspot.com/_ah/remote_api
+    appcfg.py upload_data --config_file=bulkloader.yaml --filename=mmt_gtfs/stops.txt --kind=StopLocationLoader --url=http://<version>.<appid>.appspot.com/_ah/remote_api
 
 Note that if you're running the bulkloader on a local instance of the app, you'll need to disable admin access for the remote api. The easiest way to do this is to add the following line to your app.yaml file:
 
