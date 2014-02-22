@@ -33,11 +33,7 @@ Run the loader from the command line of your development environment (scroll to 
 
     appcfg.py upload_data --config_file=bulkloader.yaml --filename=mmt_gtfs/stops.txt --kind=StopLocationLoader --url=http://<version>.<appid>.appspot.com/_ah/remote_api
 
-Note that if you're running the bulkloader on a local instance of the app, you'll need to disable admin access for the remote api. The easiest way to do this is to add the following line to your app.yaml file:
-
-`- url: /remote_api
-  script: $PYTHON_LIB/google/appengine/ext/remote_api/handler.py
-`
+Note that if you're running the bulkloader on a local instance of the app, enter any email and no password when prompted to authenticate.
 
 ### Transform the imported GTFS data
 In a browser, hit the import endpoint to initiate the transformation of the temporary data model. The transformation spawns tasks for each stop. You’ll have to monitor the taskqueue to determine when the migration is complete
