@@ -64,6 +64,7 @@ For reasons that were never debugged... there are a couple of DestinationListing
 To combat this (until someone finds the root cause), you can manually populate the datastore.
 * Direction 126 (ie Route 11) : name=UW-Dutch P&R id=126 label=UW-Dutch P&R
 * Direction 103 (ie Route 12) : name=CapSq-Dutch P&R id=103 label=CapSq-Dutch P&R 
+* Direction 154 (ie Route 25) : name=CapSq/E Towne id=154 label=CapSq/E Towne
 
 ## Flush the application's memcache
 Using the App Engine dashboard, flush the memcache. The flush option can be found on the "Memcache Viewer" page.
