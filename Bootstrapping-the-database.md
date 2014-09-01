@@ -58,6 +58,13 @@ You can start the crawler via the browser (with admin access on the App Engine a
 
 The crawler leverages the taskqueue to create several background jobs to complete the work. You will need to monitor the crawl queue via the App Engine dashboard to determine when it is complete.
 
+_**Known Issues:**_
+For reasons that were never debugged... there are a couple of DestinationListing entities that do not get initialized correctly during the craw. This results in missing labels when populating results for some stops within the API itself.
+
+To combat this (until someone finds the root cause), you can manually populate the datastore.
+* Direction 126 (ie Route 11) : name=UW-Dutch P&R id=126 label=UW-Dutch P&R
+* Direction 103 (ie Route 12) : name=CapSq-Dutch P&R id=103 label=CapSq-Dutch P&R 
+
 ## Flush the application's memcache
 Using the App Engine dashboard, flush the memcache. The flush option can be found on the "Memcache Viewer" page.
 
