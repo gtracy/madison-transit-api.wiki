@@ -72,7 +72,7 @@ Using the App Engine dashboard, flush the memcache. The flush option can be foun
 ## Create a developer key
 If this is a *brand new* instance, you need to create a dummy key for the DeveloperKeys collection. 
 
-`http://<version>.<appid>.appspot.com/crawl/routelist/configure/`
+`http://<version>.<appid>.appspot.com/admin/api/create`
 
 ## Validation
 There aren't any unit tests, but it's easy to verify any stop in the system by making APIs calls via the browser. 
