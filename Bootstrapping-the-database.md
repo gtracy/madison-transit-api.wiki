@@ -44,6 +44,7 @@ Note that if you're running the bulkloader on a local instance of the app, enter
 In a browser, hit the import endpoint to initiate the transformation of the temporary data model. The transformation spawns tasks for each stop and route. You’ll have to monitor the taskqueue to determine when the migration is complete
 
 `http://<version>.<appid>.appspot.com/gtfs/port/stops`
+
 `http://<version>.<appid>.appspot.com/gtfs/port/routes`
 
 _*Order matters here. Transform the stops data first and wait for it to complete before transforming the route data*_. 
