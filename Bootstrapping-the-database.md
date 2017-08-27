@@ -35,9 +35,9 @@ Enable the bulkloader interface to load the GTFS data into a temporary data mode
 
 Run the loader from the command line of your development environment (scroll to the right)
 
-    appcfg.py upload_data --config_file=bulkloader.yaml --filename=./stops.txt --kind=StopLocationLoader --url=http://<version>.<appid>.appspot.com/_ah/remote_api
+    appcfg.py upload_data --oauth2 --config_file=bulkloader.yaml --filename=./stops.txt --kind=StopLocationLoader --url=http://<version>.<appid>.appspot.com/_ah/remote_api
 
-    appcfg.py upload_data --config_file=bulkloader.yaml --filename=./route-listing.csv --kind=RouteListingLoader --url=http://<version>.<appid>.appspot.com/_ah/remote_api
+    appcfg.py upload_data --oauth2 --config_file=bulkloader.yaml --filename=./route-listing.csv --kind=RouteListingLoader --url=http://<version>.<appid>.appspot.com/_ah/remote_api
 
 Note that if you're running the bulkloader on a local instance of the app, enter any email and no password when prompted to authenticate.
 
