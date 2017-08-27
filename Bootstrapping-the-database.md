@@ -1,9 +1,10 @@
 This documents how to reset the transit data in the API.
 
-Wether you are creating a new server instance on App Engine for this project or are resetting the system when the Madison Metro releases their schedule changes, you'll need to follow this script.
+Wether you are creating a new server instance on App Engine for this project **_or are resetting the system when the Madison Metro releases their schedule changes_**, you'll need to follow this script.
 
 _**Notes:**_
 SMB = SMSMyBus
+
 GTFS = Google Transportation File Specification
 
 ## Flush the datastore for existing data
@@ -22,7 +23,7 @@ Import the GTFS data that describes the Metro system's stop and route data.
 
 * Metro is hand-crafting a route file that maps external routes, stops and destinations (what you would see in the actual schedule) to the internal IDs used by the Metro software system. This repo contains ```route-listing.csv``` which describes the routes. As is the case with the GTFS data, this file must be updated each time the Metro changes their schedule.
 
-* Using App Engine’s bulk uploader, import the GTFS data 
+* The steps below automate the tools available with App Engine’s bulk uploader for importing the GTFS data.
 	    https://developers.google.com/appengine/docs/python/tools/uploadingdata
 
 ### Run the bulkloader
