@@ -19,7 +19,7 @@ For existing applications, use the App Engine Datastore Admin panel to delete th
 Import the GTFS data that describes the Metro system's stop and route data.
 
 * The GTFS data can be found on the GTFS exchange. Usually faster than asking the Metro:
-            http://www.gtfs-data-exchange.com/agency/metro-transit-city-of-madison/
+            https://transitfeeds.com/feeds
 
 * Metro is hand-crafting a route file that maps external routes, stops and destinations (what you would see in the actual schedule) to the internal IDs used by the Metro software system. This repo contains ```route-listing.csv``` which describes the routes. As is the case with the GTFS data, this file must be updated each time the Metro changes their schedule.
 
